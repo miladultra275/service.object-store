@@ -1,0 +1,13 @@
+D:\OmidBoom\Backend\OmidBank.Services.ObjectStore\src\OmidBank.Services.ObjectStore\bin\Debug\net11.0\OmidBank.Services.ObjectStore.deps.json
+D:\OmidBoom\Backend\OmidBank.Services.ObjectStore\src\OmidBank.Services.ObjectStore\bin\Debug\net11.0\OmidBank.Services.ObjectStore.dll
+D:\OmidBoom\Backend\OmidBank.Services.ObjectStore\src\OmidBank.Services.ObjectStore\bin\Debug\net11.0\OmidBank.Services.ObjectStore.pdb
+D:\OmidBoom\Backend\OmidBank.Services.ObjectStore\src\OmidBank.Services.ObjectStore\obj\Debug\net11.0\OmidBank.Services.ObjectStore.csproj.AssemblyReference.cache
+D:\OmidBoom\Backend\OmidBank.Services.ObjectStore\src\OmidBank.Services.ObjectStore\obj\Debug\net11.0\OmidBank.Services.ObjectStore.GeneratedMSBuildEditorConfig.editorconfig
+D:\OmidBoom\Backend\OmidBank.Services.ObjectStore\src\OmidBank.Services.ObjectStore\obj\Debug\net11.0\OmidBank.Services.ObjectStore.AssemblyInfoInputs.cache
+D:\OmidBoom\Backend\OmidBank.Services.ObjectStore\src\OmidBank.Services.ObjectStore\obj\Debug\net11.0\OmidBank.Services.ObjectStore.AssemblyInfo.cs
+D:\OmidBoom\Backend\OmidBank.Services.ObjectStore\src\OmidBank.Services.ObjectStore\obj\Debug\net11.0\OmidBank.Services.ObjectStore.csproj.CoreCompileInputs.cache
+D:\OmidBoom\Backend\OmidBank.Services.ObjectStore\src\OmidBank.Services.ObjectStore\obj\Debug\net11.0\OmidBank.Services.ObjectStore.dll
+D:\OmidBoom\Backend\OmidBank.Services.ObjectStore\src\OmidBank.Services.ObjectStore\obj\Debug\net11.0\refint\OmidBank.Services.ObjectStore.dll
+D:\OmidBoom\Backend\OmidBank.Services.ObjectStore\src\OmidBank.Services.ObjectStore\obj\Debug\net11.0\OmidBank.Services.ObjectStore.pdb
+D:\OmidBoom\Backend\OmidBank.Services.ObjectStore\src\OmidBank.Services.ObjectStore\obj\Debug\net11.0\ref\OmidBank.Services.ObjectStore.dll
+D:\OmidBoom\Backend\OmidBank.Services.ObjectStore\src\OmidBank.Services.ObjectStore\obj\Debug\net11.0\OmidBank.3ABAA5BB.Up2Date
